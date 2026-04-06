@@ -1,0 +1,2 @@
+# CoyoDistro
+coyo Distrubution iso 
